@@ -8,4 +8,5 @@ gem "base64"
 
 group :jekyll_plugins do
   gem "jekyll-seo-tag", "~> 2.8"
+  gem "jekyll-sitemap"
 end
